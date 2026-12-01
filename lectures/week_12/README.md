@@ -2,7 +2,7 @@
 
 This week, we talk about how to take variant calls from a VCF and layer annotations on top, with the goal of filtering large variant sets down to putatively causative mutations. 
 
-- [Lecture Recording]()
+- [Lecture Recording](https://wustl.box.com/s/207tuzdzj9z0jmliyax93qri64ufnqq3)
 
 - [Slides](variant_annotation.pdf)
 
